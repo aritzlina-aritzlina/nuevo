@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=https://TU-NUEVA-URL.com">
+  <title>Redirigiendo...</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+      text-align: center;
+      padding-top: 100px;
+    }
+    a {
+      color: #0077cc;
+    }
+  </style>
+</head>
+<body>
+  <h2>🔁 Redirigiendo a la nueva página...</h2>
+  <p>Si no eres redirigido automáticamente, haz clic <a href="https://https://24maison.wixsite.com/maison24">aquí</a>.</p>
+</body>
+</html>
